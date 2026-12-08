@@ -1,0 +1,24 @@
+{
+  "name": "playwrightadvancedemo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:setup": "playwright test --project=setup",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:navigation": "playwright test tests/home-navigation.spec.ts tests/navigation-links.spec.ts tests/event-search.spec.ts tests/event-filters.spec.ts --project=chromium",
+    "show-report": "playwright show-report"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10"
+  }
+}
