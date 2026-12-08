@@ -5,6 +5,7 @@ import { ENV } from '../config/environment';
 import { LoginPage } from '../pages/loginPage';
 import { HomePage } from '../pages/homePage';
 import { ConfirmPage } from '../pages/confirmPage';
+import { EventsPage } from '../pages/eventsPage';
 
 
 type MyFixtures = {
@@ -13,6 +14,7 @@ type MyFixtures = {
   loginPage: LoginPage;
   homePage: HomePage;
   confirmPage: ConfirmPage;
+  eventsPage: EventsPage;
 };
 
 export const test = base.extend<MyFixtures>({
@@ -33,6 +35,10 @@ export const test = base.extend<MyFixtures>({
     confirmPage: async ({ page }, use) => {
     const confirmPage = new ConfirmPage(page);
     await use(confirmPage);
+  },
+    eventsPage: async ({ page }, use) => {
+    const eventsPage = new EventsPage(page);
+    await use(eventsPage);
   },
 
   apiMocks: async ({ page }, use) => {
