@@ -7,7 +7,7 @@ import {RegisterPage} from "./registerPage"
 import { Page } from "@playwright/test"
 
 
-class PoManager {  
+export class PoManager {  
 
   private readonly page: Page;
   private _confirmPage?: ConfirmPage;
@@ -28,7 +28,7 @@ class PoManager {
     get eventsPage(): EventsPage {
         return (this._eventsPage ??= new EventsPage(this.page));
     }
-    
+
   get homePage(): HomePage {
     return (this._homePage ??= new HomePage(this.page));
   }
